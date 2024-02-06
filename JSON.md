@@ -11,4 +11,9 @@
 Content-type: application/json
 
 ## Ophalen van JSON-file
+De Fetch API maakt gebruik van request en response objects. 
+
+`fetch()`
+* URL
+* Request object
 
