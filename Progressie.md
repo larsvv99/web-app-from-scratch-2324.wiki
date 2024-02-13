@@ -27,9 +27,13 @@ Vervolgens was mijn idee om een `position: relative` op de figure te zetten en e
 
 ## Scrollanimatie
 Ook wilde ik een scrollanimatie verwerken in de site, ik ben gaan zoeken op internet hoe dat mogelijk zou kunnen en kwam uit bij dit artikel, het eerste voorbeeld lukte me om te implementeren in mijn eigen site, toch wilde ik het anders hebben en zoals het tweede deel die te zien is in het voorbeeld hieronder. Uiteindelijk is dit mij niet gelukt. 
-<img width="689" alt="Scherm­afbeelding 2024-02-08 om 17 30 05" src="https://github.com/larsvv99/web-app-from-scratch-2324/assets/112852815/803df96b-6f96-463c-b795-07def0cd79d2">
+
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 17 30 05" src="https://github.com/larsvv99/web-app-from-scratch-2324/assets/112852815/803df96b-6f96-463c-b795-07def0cd79d2">
 
 Uiteindelijk heb ik dankzij Kevin die met 3 CSS code hetzelfde voor elkaar bootste als ik met veel meer code had een idee om animaties toe te voegen aan mijn individuele site. Dat door middel van: `animation:; animation-timeline: view(); 
+
+<img width="381" alt="Scherm­afbeelding 2024-02-13 om 22 31 38" src="https://github.com/larsvv99/web-app-from-scratch-2324/assets/112852815/fdc1c1b4-3af8-427c-90ac-37ea335b2b33">
+
 
 
 
